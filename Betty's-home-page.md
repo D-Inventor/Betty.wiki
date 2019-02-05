@@ -7,7 +7,7 @@ Betty is your personal bot assistant for discord gaming communities. Betty will 
 Betty is currently only available for raspberry pi, but that will change in the near future.
 To run Betty on your raspberry, you only have to send the zip file to your raspberry and unpack it at your desired location.
 
-You can run the command `./betty` just like that and she will work, but you can also run her in the background, using nohup like this: `nohup ./betty >& /dev/null &`. All output gets written to log files.
+You can run the command `./Betty` just like that and she will work, but you can also run her in the background, using nohup like this: `nohup ./Betty >& /dev/null &`. All output gets written to log files.
 
 ## Additional info
 under construction
